@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import "./globals.css";
+import "../styles/globals.css";
 import { satoshi } from "@/styles/fonts";
 import TopBanner from "@/components/layout/Banner/TopBanner";
-import Header from "@/components/layout/Header/Header";
+import Header from "@/components/layout/Header/TopNavbar";
 
 
 export const metadata: Metadata = {
